@@ -1,0 +1,10 @@
+locating classes
+    -Scan jar vs Scan Dir
+
+Mapping classes and their dependencies
+
+Instantiate services
+
+Creating the dependency container
+
+Mainly Annotations
